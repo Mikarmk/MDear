@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img" aria-labelledby="title desc">
 <title id="title">MDear star history — last 7 days</title>
-<desc id="desc">Daily cumulative totals of current GitHub stars, in UTC. 2026-12-03: 5; 2026-12-04: 5; 2026-12-05: 5; 2026-12-06: 5; 2026-12-07: 5; 2026-12-08: 5; 2026-12-09: 5. Today is partial.</desc>
+<desc id="desc">Daily cumulative totals of current GitHub stars, in UTC. 2026-12-04: 5; 2026-12-05: 5; 2026-12-06: 5; 2026-12-07: 5; 2026-12-08: 5; 2026-12-09: 5; 2026-12-10: 5. Today is partial.</desc>
 <rect width="800" height="320" fill="#ffffff"/>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
 <text x="28" y="34" fill="#24292f" font-size="17" font-weight="600">Star history</text>
@@ -15,19 +15,19 @@
 <path d="M 52,102.00 H 764" stroke="#d8dee4" stroke-width="0.7"/>
 <text x="40" y="106.00" text-anchor="end" fill="#656d76" font-size="11">6</text>
 <path d="M 52.00,127.33 C 91.56,127.33 131.11,127.33 170.67,127.33 C 210.22,127.33 249.78,127.33 289.33,127.33 C 328.89,127.33 368.44,127.33 408.00,127.33 C 447.56,127.33 487.11,127.33 526.67,127.33 C 566.22,127.33 605.78,127.33 645.33,127.33 C 684.89,127.33 724.44,127.33 764.00,127.33" fill="none" stroke="#507a82" stroke-width="2.5" stroke-linecap="round"/>
-<circle cx="52.00" cy="127.33" r="3" fill="#507a82"><title>2026-12-03: 5 stars</title></circle>
-<text x="52.00" y="279" text-anchor="middle" fill="#656d76" font-size="11">03 Dec</text>
-<circle cx="170.67" cy="127.33" r="3" fill="#507a82"><title>2026-12-04: 5 stars</title></circle>
-<text x="170.67" y="279" text-anchor="middle" fill="#656d76" font-size="11">04 Dec</text>
-<circle cx="289.33" cy="127.33" r="3" fill="#507a82"><title>2026-12-05: 5 stars</title></circle>
-<text x="289.33" y="279" text-anchor="middle" fill="#656d76" font-size="11">05 Dec</text>
-<circle cx="408.00" cy="127.33" r="3" fill="#507a82"><title>2026-12-06: 5 stars</title></circle>
-<text x="408.00" y="279" text-anchor="middle" fill="#656d76" font-size="11">06 Dec</text>
-<circle cx="526.67" cy="127.33" r="3" fill="#507a82"><title>2026-12-07: 5 stars</title></circle>
-<text x="526.67" y="279" text-anchor="middle" fill="#656d76" font-size="11">07 Dec</text>
-<circle cx="645.33" cy="127.33" r="3" fill="#507a82"><title>2026-12-08: 5 stars</title></circle>
-<text x="645.33" y="279" text-anchor="middle" fill="#656d76" font-size="11">08 Dec</text>
-<circle cx="764.00" cy="127.33" r="3" fill="#507a82"><title>2026-12-09: 5 stars</title></circle>
+<circle cx="52.00" cy="127.33" r="3" fill="#507a82"><title>2026-12-04: 5 stars</title></circle>
+<text x="52.00" y="279" text-anchor="middle" fill="#656d76" font-size="11">04 Dec</text>
+<circle cx="170.67" cy="127.33" r="3" fill="#507a82"><title>2026-12-05: 5 stars</title></circle>
+<text x="170.67" y="279" text-anchor="middle" fill="#656d76" font-size="11">05 Dec</text>
+<circle cx="289.33" cy="127.33" r="3" fill="#507a82"><title>2026-12-06: 5 stars</title></circle>
+<text x="289.33" y="279" text-anchor="middle" fill="#656d76" font-size="11">06 Dec</text>
+<circle cx="408.00" cy="127.33" r="3" fill="#507a82"><title>2026-12-07: 5 stars</title></circle>
+<text x="408.00" y="279" text-anchor="middle" fill="#656d76" font-size="11">07 Dec</text>
+<circle cx="526.67" cy="127.33" r="3" fill="#507a82"><title>2026-12-08: 5 stars</title></circle>
+<text x="526.67" y="279" text-anchor="middle" fill="#656d76" font-size="11">08 Dec</text>
+<circle cx="645.33" cy="127.33" r="3" fill="#507a82"><title>2026-12-09: 5 stars</title></circle>
+<text x="645.33" y="279" text-anchor="middle" fill="#656d76" font-size="11">09 Dec</text>
+<circle cx="764.00" cy="127.33" r="3" fill="#507a82"><title>2026-12-10: 5 stars</title></circle>
 <text x="764.00" y="279" text-anchor="middle" fill="#656d76" font-size="11">Today</text>
-<text x="28" y="307" fill="#656d76" font-size="10">GitHub · Updated 2026-12-09 · Today is partial</text>
+<text x="28" y="307" fill="#656d76" font-size="10">GitHub · Updated 2026-12-10 · Today is partial</text>
 </g></svg>
